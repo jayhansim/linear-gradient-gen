@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gradient Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Gradient Generator</h1>
+
+  <div class="upload-row">
+    <label class="upload-btn" for="file-input">Upload image</label>
+    <input type="file" id="file-input" accept="image/*" />
+  </div>
+
+  <div class="panels">
+    <div class="panel">
+      <div class="canvas-wrapper">
+        <canvas id="image-canvas"></canvas>
+        <svg id="svg-overlay"></svg>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="canvas-wrapper">
+        <canvas id="gradient-canvas"></canvas>
+      </div>
+      <button class="download-link" id="download-btn">Download wallpaper</button>
+    </div>
+  </div>
+
+  <div class="palette-section">
+    <div class="palette-label">Palette</div>
+    <div class="palette-swatches" id="palette-swatches"></div>
+    <div class="hint">Click a swatch to copy hex · Hover for details · Delete key or × to remove a stop · Click line to add stop (max 10)</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
